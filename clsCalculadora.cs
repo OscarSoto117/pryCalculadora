@@ -9,6 +9,9 @@ namespace pryCalculadora
     internal class clsCalculadora
     {
         //Atributos de entrada
+
+        //Hafi estuvo aqui xdxd
+
         private float n1, n2;
         //Atributos de salida
         private float resultado;
