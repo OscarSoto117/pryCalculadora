@@ -8,5 +8,6 @@ namespace pryCalculadora
 {
     internal class Hafizi
     {
+        public 
     }
 }
